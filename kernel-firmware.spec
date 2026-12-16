@@ -9,7 +9,7 @@
 
 Summary:	Linux kernel firmware files
 Name:		kernel-firmware
-Version:	20261019
+Version:	20261124
 Release:	1
 License:	GPLv2
 Group:		System/Kernel and hardware
